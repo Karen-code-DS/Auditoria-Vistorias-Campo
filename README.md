@@ -9,7 +9,7 @@ Aplicativo desktop em Python para consultar boletins em PDF e registros fotográ
 - **Verificação de boletins:** conta arquivos PDF e apresenta seus nomes ao selecionar um local na tabela.
 - **Verificação de fotos:** conta imagens nas subpastas de fotos e permite consultar a quantidade por pasta/data ao selecionar um local.
 - **Nomenclaturas flexíveis:** reconhece variações de pastas de boletins, como `Boletim`, `Boletins`, `BTV` e `BVP`, e de fotos, como `Foto`, `Fotos` e `Fotografias`.
-- **Tratamento especial para RH III em 2024:** considera a estrutura sem separação por tipo de vistoria e avisa o usuário.
+- **Tratamento especial para RH III em 2024:** considera a estrutura sem separação por tipo de vistoria (Manual ou Mecânico) e avisa o usuário.
 
 ## Requisitos
 
